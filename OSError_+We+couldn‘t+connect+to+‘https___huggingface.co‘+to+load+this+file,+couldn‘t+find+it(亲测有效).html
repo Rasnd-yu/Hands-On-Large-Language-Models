@@ -1,0 +1,124 @@
+<!doctype html>
+<html lang="zh-CN">
+ <head>
+  <meta charset="utf-8">
+  <link rel="canonical" href="https://blog.csdn.net/l8947943/article/details/143099409">
+  <meta http-equiv="content-type" content="text/html; charset=utf-8">
+  <meta name="renderer" content="webkit">
+  <meta name="force-rendering" content="webkit">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge,chrome=1">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, minimum-scale=1.0, maximum-scale=1.0, user-scalable=no">
+  <meta name="report" content="{&quot;pid&quot;: &quot;blog&quot;, &quot;spm&quot;:&quot;1001.2101&quot;}">
+  <meta name="referrer" content="always">
+  <meta http-equiv="Cache-Control" content="no-siteapp">
+  <link rel="alternate" media="handheld" href="#">
+  <meta name="shenma-site-verification" content="5a59773ab8077d4a62bf469ab966a63b_1497598848">
+  <meta name="applicable-device" content="pc">
+  <link href="http://toolman.ddnsfree.com:8585/cn/csdnimg/g/static/logo/favicon32.ico" rel="shortcut icon" type="image/x-icon">
+  <title>OSError: We couldn‘t connect to ‘https://huggingface.co‘ to load this file, couldn‘t find it(亲测有效)_checkout your internet connection or see how to ru-CSDN博客</title>
+  <meta name="keywords" content="checkout your internet connection or see how to run the library in offline m">
+  <meta name="csdn-baidu-search" content="{&quot;autorun&quot;:true,&quot;install&quot;:true,&quot;keyword&quot;:&quot;checkout your internet connection or see how to run the library in offline m&quot;}">
+  <meta name="description" content="文章浏览阅读9k次，点赞78次，收藏75次。意思是无法访问这个网址，主要是代码会从huggingface上下载模型，但是国内又存在墙的问题，因此，我们有两种解决方式。_checkout your internet connection or see how to run the library in offline m">
+  <link rel="stylesheet" type="text/css" href="http://toolman.ddnsfree.com:8585/cn/csdnimg/release/blogv2/dist/pc/css/detail_enter-5b2b1521a0.min.css">
+  <link rel="stylesheet" type="text/css" href="http://toolman.ddnsfree.com:8585/cn/csdnimg/release/blogv2/dist/pc/themesSkin/skin-blogstar2024/skin-blogstar2024-fc11876db1.min.css">
+  <script src="http://toolman.ddnsfree.com:8585/cn/csdnimg/g/lib/jquery/1.12.4/jquery.min.js" type="text/javascript"></script>
+  <meta name="toolbar" content="{&quot;type&quot;:&quot;0&quot;,&quot;fixModel&quot;:&quot;1&quot;}">
+  <link rel="stylesheet" type="text/css" href="http://toolman.ddnsfree.com:8585/cn/csdnimg/public/sandalstrap/1.4/css/sandalstrap.min.css">
+  <style>
+        .MathJax, .MathJax_Message, .MathJax_Preview{
+            display: none
+        }
+    </style>
+ </head>
+ <body class="nodata  " style="">
+  <link rel="stylesheet" href="http://toolman.ddnsfree.com:8585/cn/csdnimg/release/blogv2/dist/pc/css/blog_code-01256533b5.min.css">
+  <link rel="stylesheet" href="http://toolman.ddnsfree.com:8585/cn/csdnimg/release/blogv2/dist/mdeditor/css/editerView/chart-3456820cac.css">
+  <link rel="stylesheet" href="http://toolman.ddnsfree.com:8585/cn/csdnimg/g/lib/swiper/6.0.4/css/swiper.css"><div class="main_father clearfix d-flex justify-content-center mainfather-concision" style="height:100%;"><div class="container clearfix container-concision" id="mainBox">
+    <main>
+     <div class="blog-content-box"><div class="article-header-box"><div class="article-header"><div class="article-title-box">
+         <h1 class="title-article" id="articleContentId">OSError: We couldn‘t connect to ‘https://huggingface.co‘ to load this file, couldn‘t find it(亲测有效)</h1></div><div class="article-info-box"><div class="article-bar-top-box"><div class="article-bar-top"><img class="article-type-img" src="http://toolman.ddnsfree.com:8585/cn/csdnimg/release/blogv2/dist/pc/img/original.png" alt=""><div class="bar-content"> <a class="follow-nickName " href="https://blog.csdn.net/l8947943" target="_blank" rel="noopener" title="l8947943">l8947943</a> <img class="article-time-img article-heard-img" src="http://toolman.ddnsfree.com:8585/cn/csdnimg/release/blogv2/dist/pc/img/newUpTime2.png" alt=""> <span class="time">已于&nbsp;2024-11-27 14:41:52&nbsp;修改</span>
+            <div class="read-count-box"><img class="article-read-img article-heard-img" src="http://toolman.ddnsfree.com:8585/cn/csdnimg/release/blogv2/dist/pc/img/articleReadEyes2.png" alt=""> <span class="read-count">阅读量9k</span> <a id="blog_detail_zk_collection" class="un-collection" data-report-click="{&quot;mod&quot;:&quot;popu_823&quot;,&quot;spm&quot;:&quot;1001.2101.3001.4232&quot;,&quot;ab&quot;:&quot;new&quot;}"> <img class="article-collect-img article-heard-img un-collect-status isdefault" style="display:inline-block" src="http://toolman.ddnsfree.com:8585/cn/csdnimg/release/blogv2/dist/pc/img/tobarCollect2.png" alt=""> <img class="article-collect-img article-heard-img collect-status isactive" style="display:none" src="http://toolman.ddnsfree.com:8585/cn/csdnimg/release/blogv2/dist/pc/img/tobarCollectionActive2.png" alt=""> <span class="name">收藏</span> <span class="get-collection"> 75 </span> </a>
+             <div class="read-count-box is-like" data-type="top"><img class="article-read-img article-heard-img" style="display:none" id="is-like-imgactive-new" src="http://toolman.ddnsfree.com:8585/cn/csdnimg/release/blogv2/dist/pc/img/newHeart2023Active.png" alt=""> <img class="article-read-img article-heard-img" style="display:block" id="is-like-img-new" src="http://toolman.ddnsfree.com:8585/cn/csdnimg/release/blogv2/dist/pc/img/newHeart2023Black.png" alt=""> <span class="read-count" id="blog-digg-num">点赞数 78 </span></div></div></div></div><div class="operating"><a class="href-article-edit slide-toggle">CC 4.0 BY-SA版权</a></div></div><div class="blog-tags-box"><div class="tags-box artic-tag-box"><span class="label">分类专栏：</span> <a class="tag-link" href="https://blog.csdn.net/l8947943/category_7569903.html" target="_blank" rel="noopener">python问题</a> <span class="label">文章标签：</span> <a rel="nofollow" data-report-query="spm=1001.2101.3001.4223" data-report-click="{&quot;mod&quot;:&quot;popu_626&quot;,&quot;spm&quot;:&quot;1001.2101.3001.4223&quot;,&quot;strategy&quot;:&quot;huggingface&quot;,&quot;ab&quot;:&quot;new&quot;,&quot;extra&quot;:&quot;{\&quot;searchword\&quot;:\&quot;huggingface\&quot;}&quot;}" data-report-view="{&quot;mod&quot;:&quot;popu_626&quot;,&quot;spm&quot;:&quot;1001.2101.3001.4223&quot;,&quot;strategy&quot;:&quot;huggingface&quot;,&quot;ab&quot;:&quot;new&quot;,&quot;extra&quot;:&quot;{\&quot;searchword\&quot;:\&quot;huggingface\&quot;}&quot;}" class="tag-link" href="https://so.csdn.net/so/search/s.do?q=huggingface&amp;t=all&amp;o=vip&amp;s=&amp;l=&amp;f=&amp;viparticle=&amp;from_tracking_code=tag_word&amp;from_code=app_blog_art" target="_blank">huggingface</a> <a rel="nofollow" data-report-query="spm=1001.2101.3001.4223" data-report-click="{&quot;mod&quot;:&quot;popu_626&quot;,&quot;spm&quot;:&quot;1001.2101.3001.4223&quot;,&quot;strategy&quot;:&quot;os&quot;,&quot;ab&quot;:&quot;new&quot;,&quot;extra&quot;:&quot;{\&quot;searchword\&quot;:\&quot;os\&quot;}&quot;}" data-report-view="{&quot;mod&quot;:&quot;popu_626&quot;,&quot;spm&quot;:&quot;1001.2101.3001.4223&quot;,&quot;strategy&quot;:&quot;os&quot;,&quot;ab&quot;:&quot;new&quot;,&quot;extra&quot;:&quot;{\&quot;searchword\&quot;:\&quot;os\&quot;}&quot;}" class="tag-link" href="https://so.csdn.net/so/search/s.do?q=os&amp;t=all&amp;o=vip&amp;s=&amp;l=&amp;f=&amp;viparticle=&amp;from_tracking_code=tag_word&amp;from_code=app_blog_art" target="_blank">os</a> <a rel="nofollow" data-report-query="spm=1001.2101.3001.4223" data-report-click="{&quot;mod&quot;:&quot;popu_626&quot;,&quot;spm&quot;:&quot;1001.2101.3001.4223&quot;,&quot;strategy&quot;:&quot;人工智能&quot;,&quot;ab&quot;:&quot;new&quot;,&quot;extra&quot;:&quot;{\&quot;searchword\&quot;:\&quot;人工智能\&quot;}&quot;}" data-report-view="{&quot;mod&quot;:&quot;popu_626&quot;,&quot;spm&quot;:&quot;1001.2101.3001.4223&quot;,&quot;strategy&quot;:&quot;人工智能&quot;,&quot;ab&quot;:&quot;new&quot;,&quot;extra&quot;:&quot;{\&quot;searchword\&quot;:\&quot;人工智能\&quot;}&quot;}" class="tag-link" href="https://so.csdn.net/so/search/s.do?q=%E4%BA%BA%E5%B7%A5%E6%99%BA%E8%83%BD&amp;t=all&amp;o=vip&amp;s=&amp;l=&amp;f=&amp;viparticle=&amp;from_tracking_code=tag_word&amp;from_code=app_blog_art" target="_blank">人工智能</a></div></div><div class="up-time">
+          <span>于&nbsp;2024-10-20 21:52:42&nbsp;首次发布</span></div><div class="slide-content-box"><div class="article-copyright"><div class="creativecommons">
+            版权声明：本文为博主原创文章，遵循<a href="http://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener"> CC 4.0 BY-SA </a>版权协议，转载请附上原文出处链接和本声明。</div><div class="article-source-link">
+            本文链接：<a href="https://blog.csdn.net/l8947943/article/details/143099409" target="_blank">https://blog.csdn.net/l8947943/article/details/143099409</a></div></div></div></div></div></div><div id="blogHuaweiyunAdvert" class=""></div>
+      <article class="baidu_pl"><div id="article_content" class="article_content clearfix">
+        <link rel="stylesheet" href="http://toolman.ddnsfree.com:8585/cn/csdnimg/release/blogv2/dist/mdeditor/css/editerView/kdoc_html_views-1a98987dfd.css">
+        <link rel="stylesheet" href="http://toolman.ddnsfree.com:8585/cn/csdnimg/release/blogv2/dist/mdeditor/css/editerView/ck_htmledit_views-8d6d398833.css"><div id="content_views" class="markdown_views prism-atom-one-light">
+         <svg xmlns="http://www.w3.org/2000/svg" style="display: none;"><path stroke-linecap="round" d="M5,0 0,2.5 5,5z" id="raphael-marker-block" style="-webkit-tap-highlight-color: rgba(0, 0, 0, 0);"></path>
+         </svg>
+         <p>实验背景，尝试下载离线模型，代码报错提示：</p>
+         <pre class="set-code-show"><code class="prism language-python">OSError<span class="token punctuation">:</span> We couldn<span class="token string">'t connect to '</span>https<span class="token punctuation">:</span><span class="token operator">//</span>huggingface<span class="token punctuation">.</span>co<span class="token string">' to load this file, couldn'</span>t find it <span class="token keyword">in</span> the cached files <span class="token keyword">and</span> it looks like IDEA<span class="token operator">-</span>CCNL<span class="token operator">/</span>Erlangshen<span class="token operator">-</span>SimCSE<span class="token operator">-</span>110M<span class="token operator">-</span>Chinese <span class="token keyword">is</span> <span class="token keyword">not</span> the path to a directory containing a <span class="token builtin">file</span> named config<span class="token punctuation">.</span>json<span class="token punctuation">.</span>
+Checkout your internet connection <span class="token keyword">or</span> see how to run the library <span class="token keyword">in</span> offline mode at <span class="token string">'https://huggingface.co/docs/transformers/installation#offline-mode'</span><span class="token punctuation">.</span>
+</code></pre>
+         <p>意思是无法访问这个网址，主要是代码会从huggingface上下载模型，但是国内又存在墙的问题，因此，我们有两种解决方式。</p>
+         <h3><a id="1__8"></a>1. 科学上网，访问该网址</h3>
+         <p>通过全局代理的方式，实现模型的下载。</p>
+         <h3><a id="2__10"></a>2. 使用镜像网址</h3>
+         <p>国内huggingface镜像地址：<a href="https://hf-mirror.com/" rel="nofollow">https://hf-mirror.com/</a><br> 往下翻，直接可看到使用教程。主要有四种解决方式。最直接的方式就是一个个下载使用。</p>
+         <h3><a id="3__13"></a>3. 在代码中增加设置</h3>
+         <pre class="set-code-show"><code class="prism language-bash"><span class="token function">import</span> os
+os.environ<span class="token punctuation">[</span><span class="token string">'HF_ENDPOINT'</span><span class="token punctuation">]</span> <span class="token operator">=</span> <span class="token string">'https://hf-mirror.com'</span>
+</code></pre>
+         <p>截取部分代码如下所示：</p>
+         <pre class="set-code-show"><code class="prism language-bash"><span class="token function">import</span> os
+os.environ<span class="token punctuation">[</span><span class="token string">'HF_ENDPOINT'</span><span class="token punctuation">]</span> <span class="token operator">=</span> <span class="token string">'https://hf-mirror.com'</span>
+
+from transformers <span class="token function">import</span> AutoModelForCausalLM, AutoTokenizer
+
+<span class="token comment"># access_token="Your_huggingface_access_tokens" # 有些需要token</span>
+model_name <span class="token operator">=</span> <span class="token string">"Qwen/Qwen2.5-1.5B-Instruct"</span>
+model <span class="token operator">=</span> AutoModelForCausalLM.from_pretrained<span class="token punctuation">(</span>model_name<span class="token punctuation">)</span>
+tokenizer <span class="token operator">=</span> AutoTokenizer.from_pretrained<span class="token punctuation">(</span>model_name<span class="token punctuation">)</span>
+</code></pre>
+         <p>方法三是最简单的方式，也是最直接的方式，但是记得添加代码内容放在最前面，否则无效。需要什么模型，替换名字即可实现。<code>（ps：看到评论区有些朋友还是不能解决，建议你用jupyternotebook尝试运行一下，先运行前两行代码，再执行后续代码）</code></p>
+         <h3><a id="4_huggingface_mirror_33"></a>4. 尝试huggingface mirror配置方式</h3>
+         <pre class="set-code-show"><code class="prism language-python">wget https<span class="token punctuation">:</span><span class="token operator">//</span>hf<span class="token operator">-</span>mirror<span class="token punctuation">.</span>com<span class="token operator">/</span>hfd<span class="token operator">/</span>hfd<span class="token punctuation">.</span>sh
+chmod a<span class="token operator">+</span>x hfd<span class="token punctuation">.</span>sh
+</code></pre>
+         <p>接着在自己目录下找到 ~/.bashrc， 在文件末尾插入一行：<br> 然后关闭 ~/.bashrc 文件， 在命令行中运行如下命令使得上述配置生效：</p>
+         <pre class="set-code-show"><code class="prism language-python">export HF_ENDPOINT<span class="token operator">=</span>https<span class="token punctuation">:</span><span class="token operator">//</span>hf<span class="token operator">-</span>mirror<span class="token punctuation">.</span>com
+</code></pre>
+         <p>然后关闭 ~/.bashrc 文件， 在命令行中运行如下命令使得上述配置生效：</p>
+         <pre class="set-code-show"><code class="prism language-python">source <span class="token operator">~</span><span class="token operator">/</span><span class="token punctuation">.</span>bashrc
+</code></pre>
+         <p>接着，重启一下jupyter或者编辑器，重新运行代码即可生效。</p>
+         <h3><a id="5__51"></a>5. 尝试本地化运行</h3>
+         <p>去huggingface官网直接进行下载或者上镜像网站，下载对应所需的文件。至于需要哪些文件，参考这篇博客<a href="https://blog.csdn.net/qq_44297664/article/details/138128873?spm=1001.2101.3001.6650.6&amp;utm_medium=distribute.pc_relevant.none-task-blog-2%7Edefault%7Ebaidujs_baidulandingword%7ECtr-6-138128873-blog-135268100.235%5Ev43%5Epc_blog_bottom_relevance_base6&amp;depth_1-utm_source=distribute.pc_relevant.none-task-blog-2%7Edefault%7Ebaidujs_baidulandingword%7ECtr-6-138128873-blog-135268100.235%5Ev43%5Epc_blog_bottom_relevance_base6&amp;utm_relevant_index=9">传送门</a>：<br> 其次修改代码</p>
+         <pre class="set-code-show"><code class="prism language-bash"><span class="token comment"># 模型放在./models下</span>
+model_name <span class="token operator">=</span> <span class="token string">"./models/Qwen/Qwen2.5-1.5B-Instruct"</span>
+model <span class="token operator">=</span> AutoModelForCausalLM.from_pretrained<span class="token punctuation">(</span>model_name<span class="token punctuation">)</span>
+tokenizer <span class="token operator">=</span> AutoTokenizer.from_pretrained<span class="token punctuation">(</span>model_name<span class="token punctuation">)</span>
+</code></pre>
+         <h3><a id="6__62"></a>6. 吐槽</h3>
+         <p>md，这个问题查的过程中，好几个要付费订阅专栏，真的是醉了，至于吗一个个收费，太扯了！</p></div>
+        <link href="http://toolman.ddnsfree.com:8585/cn/csdnimg/release/blogv2/dist/mdeditor/css/editerView/markdown_views-0291849095.css" rel="stylesheet">
+        <link href="http://toolman.ddnsfree.com:8585/cn/csdnimg/release/blogv2/dist/mdeditor/css/style-e504d6a974.css" rel="stylesheet"></div>
+      </article></div>
+    </main></div><div class="recommend-right align-items-stretch clearfix" id="rightAside" data-type="recommend"></div></div>
+  <link rel="stylesheet" href="http://toolman.ddnsfree.com:8585/cn/csdnimg/g/lib/cboxEditor/1.1.6/embed-editor.min.css">
+  <link rel="stylesheet" href="http://toolman.ddnsfree.com:8585/cn/csdnimg/release/blog_editor_html/release1.6.12/ckeditor/plugins/codesnippet/lib/highlight/styles/atom-one-dark.css">
+  <script>
+    $(".MathJax").remove();
+    if ($('div.markdown_views pre.prettyprint code.hljs').length > 0) {
+      $('div.markdown_views')[0].className = 'markdown_views';
+    }
+  </script>
+  <script type="text/javascript" src="http://toolman.ddnsfree.com:8585/cn/csdnimg/release/blog_mathjax/MathJax.js?config=TeX-AMS-MML_HTMLorMML"></script>
+  <script type="text/x-mathjax-config">
+    MathJax.Hub.Config({
+      "HTML-CSS": {
+        linebreaks: { automatic: true, width: "94%container" },
+        imageFont: null
+      },
+      tex2jax: {
+      preview: "none",
+      ignoreClass:"title-article"
+      },
+      mml2jax: {
+      preview: 'none'
+      }
+    });
+  </script>
+ </body>
+</html>
